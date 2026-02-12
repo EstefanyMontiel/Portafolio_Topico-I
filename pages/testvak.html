@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Aprendizaje VAK</title>
+    <link rel="stylesheet" href="../css/testvak.css">
+</head>
+<body>
+    <!-- Menú de Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Test VAK</h1>
+            <ul class="nav-links">
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#test">Test</a></li>
+                <li><a href="#autor">Autor</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sección de Introducción -->
+    <section id="introduccion" class="section intro-section">
+        <div class="container">
+            <h2>¿Qué es el Test VAK?</h2>
+            <div class="intro-content">
+                <p>El modelo VAK (Visual, Auditivo, Kinestésico) es una herramienta que nos ayuda a identificar nuestro estilo de aprendizaje preferido.</p>
+                <div class="vak-cards">
+                    <div class="vak-card">
+                        <h3>👁️ Visual</h3>
+                        <p>Aprenden mejor viendo imágenes, diagramas y demostraciones visuales.</p>
+                    </div>
+                    <div class="vak-card">
+                        <h3>👂 Auditivo</h3>
+                        <p>Prefieren escuchar explicaciones, discusiones y material sonoro.</p>
+                    </div>
+                    <div class="vak-card">
+                        <h3>✋ Kinestésico</h3>
+                        <p>Aprenden haciendo, experimentando y a través del movimiento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del Test -->
+    <section id="test" class="section test-section">
+        <div class="container">
+            <h2>Realiza el Test VAK</h2>
+            <p class="test-intro">Responde las siguientes preguntas seleccionando la opción que más se ajuste a ti:</p>
+            
+            <form id="vakForm">
+                <!-- Pregunta 1 -->
+                <div class="question">
+                    <h3>1. Cuando estudias para un examen, prefieres:</h3>
+                    <label><input type="radio" name="q1" value="V"> Leer y revisar apuntes con diagramas</label>
+                    <label><input type="radio" name="q1" value="A"> Escuchar grabaciones o explicaciones</label>
+                    <label><input type="radio" name="q1" value="K"> Practicar con ejercicios y ejemplos</label>
+                </div>
+
+                <!-- Pregunta 2 -->
+                <div class="question">
+                    <h3>2. Al aprender algo nuevo, te resulta más fácil:</h3>
+                    <label><input type="radio" name="q2" value="V"> Ver demostraciones o videos</label>
+                    <label><input type="radio" name="q2" value="A"> Que alguien te lo explique verbalmente</label>
+                    <label><input type="radio" name="q2" value="K"> Intentarlo tú mismo/a</label>
+                </div>
+
+                <!-- Pregunta 3 -->
+                <div class="question">
+                    <h3>3. Cuando das direcciones a alguien:</h3>
+                    <label><input type="radio" name="q3" value="V"> Dibujas un mapa o señalas visualmente</label>
+                    <label><input type="radio" name="q3" value="A"> Das instrucciones verbales paso a paso</label>
+                    <label><input type="radio" name="q3" value="K"> Prefieres llevar a la persona al lugar</label>
+                </div>
+
+                <!-- Pregunta 4 -->
+                <div class="question">
+                    <h3>4. En tu tiempo libre prefieres:</h3>
+                    <label><input type="radio" name="q4" value="V"> Ver películas o mirar fotografías</label>
+                    <label><input type="radio" name="q4" value="A"> Escuchar música o podcasts</label>
+                    <label><input type="radio" name="q4" value="K"> Hacer deportes o actividades manuales</label>
+                </div>
+
+                <!-- Pregunta 5 -->
+                <div class="question">
+                    <h3>5. Recuerdas mejor:</h3>
+                    <label><input type="radio" name="q5" value="V"> Las caras de las personas</label>
+                    <label><input type="radio" name="q5" value="A"> Los nombres de las personas</label>
+                    <label><input type="radio" name="q5" value="K"> Las experiencias vividas con las personas</label>
+                </div>
+
+                <!-- Pregunta 6 -->
+                <div class="question">
+                    <h3>6. Durante una clase, prefieres:</h3>
+                    <label><input type="radio" name="q6" value="V"> Tomar apuntes detallados y hacer esquemas</label>
+                    <label><input type="radio" name="q6" value="A"> Escuchar atentamente la explicación</label>
+                    <label><input type="radio" name="q6" value="K"> Participar en actividades prácticas</label>
+                </div>
+
+                <!-- Pregunta 7 -->
+                <div class="question">
+                    <h3>7. Al armar un mueble nuevo:</h3>
+                    <label><input type="radio" name="q7" value="V"> Sigues las instrucciones visuales paso a paso</label>
+                    <label><input type="radio" name="q7" value="A"> Pides ayuda o buscas un tutorial en video con audio</label>
+                    <label><input type="radio" name="q7" value="K"> Prefieres experimentar directamente</label>
+                </div>
+
+                <!-- Pregunta 8 -->
+                <div class="question">
+                    <h3>8. Cuando necesitas concentrarte:</h3>
+                    <label><input type="radio" name="q8" value="V"> Necesitas un espacio ordenado visualmente</label>
+                    <label><input type="radio" name="q8" value="A"> Prefieres silencio o música de fondo</label>
+                    <label><input type="radio" name="q8" value="K"> Te mueves o necesitas objetos para manipular</label>
+                </div>
+
+                <!-- Pregunta 9 -->
+                <div class="question">
+                    <h3>9. Al leer un libro:</h3>
+                    <label><input type="radio" name="q9" value="V"> Imaginas las escenas vívidamente</label>
+                    <label><input type="radio" name="q9" value="A"> Escuchas las voces de los personajes en tu mente</label>
+                    <label><input type="radio" name="q9" value="K"> Sientes las emociones y sensaciones descritas</label>
+                </div>
+
+                <!-- Pregunta 10 -->
+                <div class="question">
+                    <h3>10. Para resolver un problema prefieres:</h3>
+                    <label><input type="radio" name="q10" value="V"> Hacer diagramas o listas visuales</label>
+                    <label><input type="radio" name="q10" value="A"> Discutirlo con alguien o hablar en voz alta</label>
+                    <label><input type="radio" name="q10" value="K"> Escribir o trabajar con objetos físicos</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Ver Resultados</button>
+            </form>
+
+            <!-- Resultados -->
+            <div id="resultados" class="resultados" style="display: none;">
+                <h2>Tus Resultados</h2>
+                <div id="resultado-contenido"></div>
+                <button onclick="reiniciarTest()" class="submit-btn">Reiniciar Test</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del Autor -->
+    <section id="autor" class="section autor-section">
+        <div class="container">
+            <h2>Sobre el Autor</h2>
+            <div class="autor-info">
+                <img src="../assets/author/author.jpg" alt="Foto del autor" class="autor-foto">
+                <div class="autor-detalles">
+                    <h3>Arlin Estefany Montiel</h3>
+                    <p class="carrera">📚 Ingeniería en Sistemas Computacionales</p>
+                </div>
+            </div>
+
+            <h3 class="galeria-titulo">Galería de Imágenes</h3>
+            <div class="galeria">
+                <img src="../assets/author/img1.jpg" alt="Imagen 1">
+                <img src="../assets/author/img2.jpg" alt="Imagen 1">
+                <img src="../assets/author/img3.jpeg" alt="Imagen 1">
+                <img src="../assets/author/img4.jpeg" alt="Imagen 1">
+                <img src="../assets/author/img5.jpeg" alt="Imagen 1">
+                <img src="../assets/author/img6.jpeg" alt="Imagen 1">
+                <img src="../assets/author/img7.jpeg" alt="Imagen 1">
+                <img src="../assets/author/img8.jpeg" alt="Imagen 1">
+                <img src="../assets/author/img9.jpeg" alt="Imagen 1">
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        Proyecto 1
+    </footer>
+
+    <script src="../js/testvak.js"></script>
+</body>
+</html>

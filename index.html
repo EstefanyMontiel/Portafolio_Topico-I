@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio educativo con proyectos interactivos">
+    <title>Portafolio Educativo | Proyectos Interactivos</title>
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Portafolio</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#autor" class="nav-link">Autor</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+                
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="animated-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Proyectos</span>
+                <span class="title-line">Educativos</span>
+            </h1>
+            <p class="hero-subtitle">Explora herramientas innovadoras de aprendizaje</p>
+            <div class="hero-buttons">
+                <a href="#proyectos" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> Ver Proyectos
+                </a>
+                <a href="#autor" class="btn btn-secondary">
+                    <i class="fas fa-user"></i> Conocer Más
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Proyectos -->
+    <section id="proyectos" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Proyectos</h2>
+                <p class="section-subtitle">Herramientas interactivas para potenciar el aprendizaje</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- PROYECTO 1. Tarjeta TEST VAK Preguntas -->
+                <article class="project-card" data-category="evaluacion">
+                    <div class="card-image">
+                        <img src="images/projects/vak-preview.jpg" alt="Test VAK Escritura">
+                        <div class="card-overlay">
+                            <a href="pages/testvak.html" class="overlay-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag tag-visual">Visual</span>
+                            <span class="tag tag-interactive">Interactivo</span>
+                        </div>
+                        <h3 class="card-title">Test VAK</h3>
+                        <p class="card-description">
+                            Descubre tu estilo de aprendizaje: Visual, Auditivo o Kinestésico. 
+                            Responde preguntas interactivas y recibe un análisis de tu estilo de aprendizaje.
+                        </p>
+                        <div class="card-footer">
+                            <div class="card-tech">
+                                <i class="fab fa-html5"></i>
+                                <i class="fab fa-css3-alt"></i>
+                                <i class="fab fa-js"></i>
+                            </div>
+                            <a href="pages/testvak.html" class="card-link">
+                                Explorar <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>  
+                </article>
+                <!-- Proyecto 2 VAK -->
+                <article class="project-card" data-category="evaluacion">
+                    <div class="card-image">
+                        <img src="images/projects/vak-preview.jpg" alt="Test VAK Escritura">
+                        <div class="card-overlay">
+                            <a href="pages/vakesc.html" class="overlay-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag tag-visual">Visual</span>
+                            <span class="tag tag-interactive">Interactivo</span>
+                        </div>
+                        <h3 class="card-title">VAK Escritura</h3>
+                        <p class="card-description">
+                            Descubre tu estilo de aprendizaje: Visual, Auditivo o Kinestésico. 
+                            Herramienta interactiva con análisis automático de texto.
+                        </p>
+                        <div class="card-footer">
+                            <div class="card-tech">
+                                <i class="fab fa-html5"></i>
+                                <i class="fab fa-css3-alt"></i>
+                                <i class="fab fa-js"></i>
+                            </div>
+                            <a href="pages/vakesc.html" class="card-link">
+                                Explorar <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>  
+                </article>
+
+                <!-- Proyecto 3: Taxonomía de Bloom -->
+                <article class="project-card" data-category="educacion">
+                    <div class="card-image">
+                        <img src="images/projects/bloom-preview.jpg" alt="Taxonomía de Bloom">
+                        <div class="card-overlay">
+                            <a href="pages/taxbloom.html" class="overlay-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag tag-education">Educación</span>
+                            <span class="tag tag-theory">Teoría</span>
+                        </div>
+                        <h3 class="card-title">Taxonomía de Bloom</h3>
+                        <p class="card-description">
+                            Explora los niveles de pensamiento cognitivo según la taxonomía de Bloom. 
+                            Visualización interactiva y ejemplos prácticos.
+                        </p>
+                        <div class="card-footer">
+                            <div class="card-tech">
+                                <i class="fab fa-html5"></i>
+                                <i class="fab fa-css3-alt"></i>
+                                <i class="fab fa-js"></i>
+                            </div>
+                            <a href="pages/taxbloom.html" class="card-link">
+                                Explorar <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+        <!-- Autor -->
+    <section id="autor" class="section author-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre el Autor</h2>
+            </div>
+
+            <div class="author-card">
+                <div class="author-image-container">
+                    <div class="author-image-wrapper">
+                        <img src="../assets/author/author.jpg" alt="Foto del autor" class="author-image">
+                        <div class="author-image-border"></div>
+                    </div>
+                </div>
+                
+                <div class="author-info">
+                    <h3 class="author-name">Arlin Estefany Montiel Ruiz</h3>
+                    <p class="author-career">
+                        <i class="fas fa-graduation-cap"></i>
+                        Ingeniería en Software G.32 
+                    </p>
+                    <p class="author-email">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:tu@email.com">fanny18mre@gmail.com</a>
+                    </p>
+                    
+                    <div class="author-bio">
+                        <p>
+                        </p>
+                    </div>
+
+                    <div class="author-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="2">0</span>
+                            <span class="stat-label">Proyectos</span>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Galería -->
+    <section id="galeria" class="section gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galería</h2>
+                <p class="section-subtitle">Momentos y proyectos capturados</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-index="1">
+                    <img src="../assets/author/img1.jpg" alt="Imagen 1" loading="lazy">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="../assets/author/img2.jpg" alt="Imagen 2" loading="lazy">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="../assets/author/img3.jpeg" alt="Imagen 3" loading="lazy">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="../assets/author/img4.jpeg" alt="Imagen 4" loading="lazy">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="../assets/author/img5.jpeg" alt="Imagen 5" loading="lazy">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <img src="../assets/author/img6.jpeg" alt="Imagen 6" loading="lazy">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="7">
+                    <img src="../assets/author/img7.jpeg" alt="Imagen 7" loading="lazy">
+                </div>
+                <div class="gallery-item" data-index="8">
+                    <img src="../assets/author/img8.jpeg" alt="Imagen 8" loading="lazy">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="9">
+                    <img src="../assets/author/img9.jpeg" alt="Imagen 9" loading="lazy">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="10">
+                    <img src="../assets/author/img10.jpeg" alt="Imagen 10" loading="lazy">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Botón Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

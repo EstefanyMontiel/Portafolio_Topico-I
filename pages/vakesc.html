@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VAK - Descubre tu estilo de aprendizaje">
+    <title>VAK - Estilo de Aprendizaje</title>
+    <link rel="stylesheet" href="../css/vakesc.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">VAK</div>
+            <ul class="nav-menu">
+                <li><a href="#introduccion" class="nav-link">Introducción</a></li>
+                <li><a href="#dinamica" class="nav-link">Dinámica</a></li>
+                <li><a href="#autor" class="nav-link">Autor</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Descubre tu Estilo de Aprendizaje</h1>
+            <p class="hero-subtitle">Test VAK - Visual, Auditivo, Kinestésico</p>
+            <a href="#dinamica" class="cta-button">Comenzar Test</a>
+        </div>
+    </header>
+
+    <!-- Introducción -->
+    <section id="introduccion" class="section">
+        <div class="container">
+            <h2 class="section-title">¿Qué es el Test VAK?</h2>
+            <div class="intro-grid">
+                <div class="intro-card visual">
+                    <div class="icon">👁️</div>
+                    <h3>Visual</h3>
+                    <p>Las personas visuales aprenden mejor a través de imágenes, gráficos, diagramas y representaciones visuales.</p>
+                </div>
+                <div class="intro-card auditivo">
+                    <div class="icon">👂</div>
+                    <h3>Auditivo</h3>
+                    <p>Los aprendices auditivos prefieren escuchar información, discusiones y explicaciones verbales.</p>
+                </div>
+                <div class="intro-card kinestesico">
+                    <div class="icon">✋</div>
+                    <h3>Kinestésico</h3>
+                    <p>Los kinestésicos aprenden haciendo, a través de experiencias prácticas y movimiento físico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dinámica -->
+    <section id="dinamica" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Realiza el Test</h2>
+            <div class="test-container">
+                <p class="test-instructions">
+                    Escribe un breve párrafo sobre cómo prefieres aprender algo nuevo. 
+                    Usa palabras que describan tu experiencia de aprendizaje.
+                </p>
+                <form id="testForm" class="test-form">
+                    <textarea 
+                        id="userInput" 
+                        class="test-textarea" 
+                        placeholder="Ejemplo: Cuando aprendo algo nuevo, me gusta ver ejemplos visuales, observar diagramas y mirar videos explicativos..."
+                        rows="6"
+                        required
+                        aria-label="Escribe tu texto aquí"
+                    ></textarea>
+                    <button type="submit" class="submit-button">Analizar mi estilo</button>
+                </form>
+                
+                <div id="resultado" class="resultado hidden">
+                    <h3>Tu resultado:</h3>
+                    <div class="resultado-content">
+                        <div class="resultado-tipo">
+                            <span class="tipo-nombre" id="tipoNombre"></span>
+                            <span class="tipo-porcentaje" id="tipoPorcentaje"></span>
+                        </div>
+                        <div class="resultado-descripcion" id="tipoDescripcion"></div>
+                        <div class="resultado-stats">
+                            <div class="stat-bar">
+                                <span>Visual</span>
+                                <div class="bar">
+                                    <div class="bar-fill visual-bar" id="visualBar"></div>
+                                </div>
+                                <span id="visualPercent">0%</span>
+                            </div>
+                            <div class="stat-bar">
+                                <span>Auditivo</span>
+                                <div class="bar">
+                                    <div class="bar-fill auditivo-bar" id="auditivoBar"></div>
+                                </div>
+                                <span id="auditivoPercent">0%</span>
+                            </div>
+                            <div class="stat-bar">
+                                <span>Kinestésico</span>
+                                <div class="bar">
+                                    <div class="bar-fill kinestesico-bar" id="kinestesicoBar"></div>
+                                </div>
+                                <span id="kinestesicoPercent">0%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Autor -->
+    <section id="autor" class="section">
+        <div class="container">
+            <h2 class="section-title">Sobre el Autor</h2>
+            <div class="autor-card">
+                <img src="../assets/author/author.jpg" alt="Foto del autor" class="autor-foto">
+                <div class="autor-info">
+                    <h3 class="autor-nombre">Arlin Estefany Montiel</h3>
+                    <p class="autor-email">📧 <a href="mailto:fanny18mre@gmail.com">fanny18mre@gmail.com</a></p>
+                    <p class="autor-bio">
+                    
+                    </p>
+                </div>  
+            </div>
+                        
+            <h3 class="galeria-title">Galería</h3>
+            <div class="galeria">
+                <div class="galeria-item"><img src="../assets/author/img1.jpg" alt="Imagen 1"></div>
+                <div class="galeria-item"><img src="../assets/author/img2.jpg" alt="Imagen 2"></div>
+                <div class="galeria-item"><img src="../assets/author/img3.jpeg" alt="Imagen 3"></div>
+                <div class="galeria-item"><img src="../assets/author/img4.jpeg" alt="Imagen 4"></div>
+                <div class="galeria-item"><img src="../assets/author/img5.jpeg" alt="Imagen 5"></div>
+                <div class="galeria-item"><img src="../assets/author/img6.jpeg" alt="Imagen 6"></div>
+                <div class="galeria-item"><img src="../assets/author/img7.jpeg" alt="Imagen 7"></div>
+                <div class="galeria-item"><img src="../assets/author/img8.jpeg" alt="Imagen 8"></div>
+                <div class="galeria-item"><img src="../assets/author/img9.jpeg" alt="Imagen 9"></div>
+                <div class="galeria-item"><img src="../assets/author/img10.jpeg" alt="Imagen 10"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p></p>
+        </div>
+    </footer>
+
+    <script src="../js/vakesc.js"></script>
+</body>
+</html>
